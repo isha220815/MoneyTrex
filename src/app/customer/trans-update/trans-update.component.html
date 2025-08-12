@@ -1,0 +1,50 @@
+<div id="contact" class="contact-us section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 wow fadeInRight" data-wow-duration="0.5s" data-wow-delay="0.25s">
+          <form id="contact" #myform="ngForm" (ngSubmit)="updtrans()">
+            <div class="row">
+              <div class="col-lg-6">
+                <fieldset>
+                  <input type="text" name="title" [(ngModel)]="trans.title">
+                </fieldset>
+              </div>
+              <div class="col-lg-6">
+                <fieldset>
+                  <input type="date" name="entrydate" [(ngModel)]="trans.entrydate">
+                </fieldset>
+              </div>
+              <div class="col-lg-6">
+                <fieldset>
+                  <select name="type" [(ngModel)]="trans.type" class="form-select">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                  </select>
+                </fieldset>
+              </div>
+              <div class="col-lg-6">
+                <fieldset>
+                  <input name="amount" type="number" [(ngModel)]="trans.amount"> 
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <textarea name="description" class="form-control" type="text" [(ngModel)]="trans.description" ></textarea>
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <button type="submit" id="form-submit" class="main-button ">Update Transaction</button>
+                </fieldset>
+              </div>
+            </div>
+            <div class="contact-dec">
+              <img src="assets/assets/images/contact-decoration.png" alt="">
+            </div>
+          </form>
+
+ 
+        </div>
+      </div>
+    </div>
+  </div>
