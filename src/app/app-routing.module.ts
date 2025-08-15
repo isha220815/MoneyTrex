@@ -10,6 +10,7 @@ import { CustomerHomeComponent } from './customer/customer-home/customer-home.co
 import { CustomertransactionComponent } from './customer/customertransaction/customertransaction.component';
 import { CustomerExpenselimiterComponent } from './customer/customer-expenselimiter/customer-expenselimiter.component';
 import { TransUpdateComponent } from './customer/trans-update/trans-update.component';
+import { ReportComponent } from './customer/report/report.component';
 
 const routes: Routes = [
   {path:"",component:HomeComponent},
@@ -22,7 +23,8 @@ const routes: Routes = [
       {path:"",component:CustomerHomeComponent},
       {path:"trans",component:CustomertransactionComponent},
       {path:"exp",component:CustomerExpenselimiterComponent},
-      {path:"transupdate/:id",component:TransUpdateComponent}
+      {path:"transupdate/:id",component:TransUpdateComponent},
+      {path:"report",component:ReportComponent}
     ],
   }
 

@@ -15,7 +15,8 @@ import { CustomerHomeComponent } from './customer/customer-home/customer-home.co
 import { CustomerDashboardComponent } from './customer/customer-dashboard/customer-dashboard.component';
 import { CustomertransactionComponent } from './customer/customertransaction/customertransaction.component';
 import { CustomerExpenselimiterComponent } from './customer/customer-expenselimiter/customer-expenselimiter.component';
-import { TransUpdateComponent } from './customer/trans-update/trans-update.component'
+import { TransUpdateComponent } from './customer/trans-update/trans-update.component';
+import { ReportComponent } from './customer/report/report.component'
 
 @NgModule({
   declarations: [
@@ -30,7 +31,8 @@ import { TransUpdateComponent } from './customer/trans-update/trans-update.compo
     CustomerDashboardComponent,
     CustomertransactionComponent,
     CustomerExpenselimiterComponent,
-    TransUpdateComponent
+    TransUpdateComponent,
+    ReportComponent
   ],
   imports: [
     BrowserModule,
